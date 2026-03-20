@@ -192,7 +192,7 @@ This project uses the **Volve Field Dataset**, openly released by Equinor in 201
 ## 👤 Author
 
 **Partha Sarathi Mitra**  
-Petroleum Engineer | Geophysics | AI/ML
+Geoscience Engineer | Geophysics | AI/ML
 
 - GitHub: [github.com/ParthaMitra659](https://github.com/ParthaMitra659)
 - LinkedIn: https://www.linkedin.com/in/partha-sarathi-mitra-a06927249/

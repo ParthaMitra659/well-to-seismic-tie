@@ -1,0 +1,8 @@
+numpy
+matplotlib
+scipy
+pandas
+lasio
+segyio
+plotly
+jupyter

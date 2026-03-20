@@ -5,7 +5,6 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://python.org)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)](https://jupyter.org)
 [![Plotly](https://img.shields.io/badge/Plotly-Interactive-blueviolet?logo=plotly)](https://plotly.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 ---
 
@@ -196,15 +195,10 @@ This project uses the **Volve Field Dataset**, openly released by Equinor in 201
 Petroleum Engineer | Geophysics | AI/ML
 
 - GitHub: [github.com/ParthaMitra659](https://github.com/ParthaMitra659)
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com)
+- LinkedIn: https://www.linkedin.com/in/partha-sarathi-mitra-a06927249/
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
-
----
 
 ## 🙏 Acknowledgements
 
